@@ -1,0 +1,447 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.main-section {
+  min-height: 100vh;
+  padding-top: 0;
+  padding-bottom: 110px;
+}
+.header {
+  width: 100%;
+  padding: 16px 0px;
+  background-color: #fff;
+  /* position: fixed;
+  top: 0;
+  left: 0;
+  right: 0; */
+  box-shadow: 3px 3px 5px 1px rgb(218, 218, 218);
+  /* z-index: 1000; */
+}
+.header .nav-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid orange;
+}
+.header .nav-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.header .nav-left,
+.header .nav-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.nav-content {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.nav-left span {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: orangered;
+  color: white;
+  margin-right: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.nav-left div h1,
+.nav-left div p {
+  margin: 0;
+}
+.nav-left div h1 {
+  font-size: 24px;
+}
+.nav-left div p {
+  font-size: 14px;
+  color: oklch(55.1% 0.027 264.364);
+}
+.nav-right i {
+  margin-right: 25px;
+  font-size: 20px;
+  color: rgb(87, 87, 87);
+  transition: 0.2s;
+}
+.nav-right i:hover {
+  color: orangered;
+}
+.main-section .dinner-section {
+  border: 1px solid oklch(88.431% 0.04753 17.974);
+  width: 75%;
+  margin: auto;
+  margin-top: 30px;
+  border-radius: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+.meal-img {
+  width: 40%;
+  min-height: 700px;
+  position: relative;
+}
+.meal-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px 0 0 25px;
+}
+.meal_description {
+  border-radius: 0 25px 25px 0;
+  height: 635px;
+  overflow-y: auto;
+}
+.meal_description::-webkit-scrollbar {
+  width: 6px;
+  /* background-color: #fabdca; */
+}
+.meal_description::-webkit-scrollbar-track {
+  background-color: #eee;
+  border-radius: 10px;
+}
+.meal_description::-webkit-scrollbar-thumb {
+  background-color: #fdd5d5;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.meal_description::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(161, 124, 105);
+}
+.nav {
+  padding: 16px 0px;
+  background-color: transparent;
+  position: static;
+  box-shadow: none;
+}
+.nav-pills .nav-item {
+  width: fit-content;
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  color: orangered;
+  background-color: transparent;
+}
+.nav-link:focus-visible {
+  box-shadow: 0;
+  border: 2px solid black;
+}
+.nav {
+  --bs-nav-link-padding-x: 5px;
+  --bs-nav-link-padding-y: 2px;
+  --bs-nav-link-font-weight: 500;
+  --bs-nav-link-color: oklch(55.1% 0.027 264.364);
+  --bs-nav-link-hover-color: oklch(37.3% 0.034 259.733);
+  --bs-nav-link-disabled-color: var(--bs-secondary-color);
+}
+.nav-link {
+  margin-right: 10px;
+  font-size: 18px;
+}
+.nav-pills {
+  padding: 16px;
+  border-bottom: 1px solid oklch(75.042% 0.00622 264.623);
+}
+.nav-link i {
+  margin-right: 5px;
+}
+.meal_description {
+  padding: 40px;
+}
+.ingredient-content {
+  padding: 24px;
+  min-height: 350px;
+  overflow-y: auto;
+  /* scrollbar-width: thin; */
+  background-color: white;
+  border-radius: 15px;
+}
+
+.ingredient {
+  display: flex;
+  color: rgb(72, 72, 72);
+  align-items: center;
+  margin-bottom: 12px;
+}
+.ingredient span {
+  width: 24px;
+  height: 24px;
+  display: block;
+  color: white;
+  background-color: orangered;
+  border-radius: 50%;
+  margin-right: 12px;
+  font-size: 12px;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ingredient p {
+  margin-bottom: 0;
+  font-weight: 400;
+}
+.reviews {
+  background-color: #fff;
+  width: 160px;
+  padding: 8px 16px;
+  box-sizing: content-box;
+  border-radius: 25px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+.reviews .reviews-numbers {
+  /* margin-left: 5px; */
+  font-size: 14px;
+  color: rgb(99, 99, 99);
+}
+.reviews .rating {
+  margin: 0px 5px;
+  font-weight: 800;
+}
+.reviews .star {
+  color: oklch(85.2% 0.199 91.936);
+}
+.prep-cook-servings {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 90%;
+  padding: 24px;
+  border-radius: 15px;
+  background-color: #fff;
+  position: absolute;
+  left: 5%;
+  bottom: 30px;
+}
+.prep-time,
+.cook-time,
+.servings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.prep-time i,
+.cook-time i,
+.servings i {
+  font-size: 30px;
+}
+.prep-time i {
+  color: #f57a0f;
+}
+.cook-time i {
+  color: oklch(63.7% 0.237 25.331);
+}
+.servings i {
+  color: oklch(62.3% 0.214 259.815);
+}
+.prep-time span:first-child {
+  color: gray;
+}
+.prep,
+.cook,
+.serve {
+  color: oklch(55.1% 0.027 264.364);
+  font-size: 14px;
+}
+.main-section .dinner-section {
+  min-height: 700px;
+}
+.d-flex {
+  display: flex;
+  column-gap: 10px;
+}
+.ingredient-num {
+  width: 30px;
+  height: 30px;
+  background-color: orangered;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  flex-shrink: 0;
+}
+.color-gray {
+  color: oklch(55.1% 0.027 264.364);
+}
+.meal-info #preparing,
+.meal-info #meal-type {
+  width: fit-content;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 15px;
+  font-weight: 600;
+}
+.meal-info #preparing {
+  color: oklch(52.7% 0.154 150.069);
+  background: oklch(96.2% 0.044 156.743);
+}
+.meal-info #meal-type {
+  color: oklch(48.8% 0.243 264.376);
+  background: oklch(93.2% 0.032 255.585);
+}
+.meal_description .menu {
+  background-color: #fff;
+}
+.menu .alert {
+  border-left: 5px solid red;
+}
+.meal_description .menu .custom-alert {
+  display: none;
+}
+.alert-info p {
+  margin: 0;
+}
+.menu .meal-info {
+  margin-bottom: 20px;
+}
+#meal-name {
+  font-weight: 700;
+  color: oklch(21% 0.034 264.665);
+}
+#meal-description {
+  font-size: 18px;
+  color: oklch(44.6% 0.03 256.802);
+}
+#pills-ingredients {
+  background-color: #fdf6f6;
+}
+.meal-info-icons {
+  text-align: center;
+}
+.meal-info-icons span {
+  display: block;
+  width: 48px;
+  height: 48px;
+  background-color: oklch(95.4% 0.038 75.164);
+  color: oklch(64.6% 0.222 41.116);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#pills-instruction .instruction-num {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  background-color: orangered;
+  border-radius: 15px;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  flex-shrink: 0;
+}
+#pills-instruction .instruction-data {
+  margin-bottom: 15px;
+}
+
+.tab-pane {
+  display: none;
+}
+.tab-pane.active {
+  display: block;
+}
+.try-btn {
+  margin: 40px;
+  padding: 12px 24px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  font-weight: 500;
+  background: #f57a0f;
+  background: linear-gradient(
+    90deg,
+    rgba(245, 122, 15, 1) 0%,
+    rgba(224, 73, 22, 1) 50%,
+    rgba(224, 73, 22, 1) 100%
+  );
+}
+.try-btn i {
+  margin-right: 10px;
+}
+.full-meal-info {
+  width: 60%;
+}
+.chef-tip {
+  width: 100%;
+  padding: 16px;
+  border-radius: 15px;
+  border-left: 5px solid oklch(82.8% 0.189 84.429);
+  margin-bottom: 20px;
+  background-color: oklch(98.232% 0.00855 16.584);
+}
+/* #pills-nutrition{
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 15px;
+} */
+.nutrition-content {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 15px;
+  row-gap: 10px;
+}
+.nutrition {
+  width: 48%;
+  padding: 10px;
+  background-color: #f0ebee;
+  border-radius: 15px;
+  align-items: center;
+  justify-content: space-between;
+}
+.nutrition p {
+  margin-bottom: 0;
+  font-weight: 800;
+  width: 50%;
+}
+.nutrition-icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  flex-shrink: 0;
+
+  /* color:#f57a0f; */
+}
+.bg-orange {
+  background-color: oklch(95.4% 0.038 75.164);
+  color: orangered;
+}
+.bg-blue {
+  background-color: oklch(93.2% 0.032 255.585);
+  color: rgb(5, 112, 227);
+}
+.bg-yellow {
+  background-color: oklch(97.3% 0.071 103.193);
+  color: oklch(68.1% 0.162 75.834);
+}
+.bg-red {
+  background-color: oklch(93.6% 0.032 17.717);
+  color: oklch(57.7% 0.245 27.325);
+}
+.bg-green {
+  background-color: oklch(96.2% 0.044 156.743);
+  color: oklch(62.7% 0.194 149.214);
+}
+.bg-pink {
+  background-color: oklch(94.8% 0.028 342.258);
+  color: oklch(59.2% 0.249 0.584);
+}
